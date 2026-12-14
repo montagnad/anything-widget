@@ -1,0 +1,155 @@
+{
+  "widgets": [
+    {
+      "id": "praia",
+      "name": "Praia 🌴",
+      "layout": "blocks",
+      "background": "#B51F55",
+      "foreground": "#FFFFFF",
+      "muted": "#F4B5C8",
+      "accent": "#FFD0A8",
+      "cornerRadius": 24,
+      "padding": {
+        "horizontal": 16,
+        "top": 12,
+        "bottom": 7
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": "FALTAM",
+          "size": 12,
+          "color": "#F4B5C8",
+          "margin": {
+            "top": 2
+          }
+        },
+        {
+          "type": "countdown",
+          "target": "2026-12-29",
+          "format": "{days} dias",
+          "formatOne": "{days} dia",
+          "whenDone": "Boa viagem!",
+          "size": 34,
+          "weight": "bold",
+          "color": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "text": "29 DE DEZEMBRO",
+          "size": 11,
+          "color": "#F4B5C8"
+        },
+        {
+          "type": "spacer"
+        },
+        {
+          "type": "dots",
+          "target": "2026-12-29",
+          "perRow": 8,
+          "max": 15,
+          "size": 18,
+          "color": "#FFD0A8"
+        },
+        {
+          "type": "spacer"
+        }
+      ]
+    },
+    {
+      "id": "lancamento",
+      "name": "Lançamento 14/01",
+      "layout": "blocks",
+      "background": "#17171C",
+      "foreground": "#F5F5F7",
+      "muted": "#9A9AA5",
+      "accent": "#FF7A45",
+      "cornerRadius": 24,
+      "padding": {
+        "horizontal": 16,
+        "vertical": 12
+      },
+      "blocks": [
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "text",
+              "text": "Lançamento 14/01",
+              "size": 18,
+              "weight": "bold",
+              "onTap": "open",
+              "grow": true
+            },
+            {
+              "type": "refresh",
+              "size": 17
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Time Produto",
+          "size": 12,
+          "color": "#9A9AA5",
+          "margin": {
+            "top": 1
+          }
+        },
+        {
+          "type": "countdown",
+          "target": "2027-01-14T09:00:00-03:00",
+          "format": "Faltam {days} dias",
+          "formatOne": "Falta {days} dia",
+          "whenDone": "É hoje!",
+          "size": 15,
+          "weight": "bold",
+          "background": "#3A2A24",
+          "cornerRadius": 12,
+          "padding": {
+            "horizontal": 12,
+            "vertical": 5
+          },
+          "margin": {
+            "top": 8
+          }
+        },
+        {
+          "type": "items",
+          "margin": {
+            "top": 8
+          },
+          "size": 13,
+          "valueSize": 12,
+          "items": [
+            {
+              "label": "QA",
+              "value": "concluído",
+              "done": true
+            },
+            {
+              "label": "Pricing page",
+              "value": "em andamento"
+            },
+            {
+              "label": "Press kit",
+              "value": "a fazer"
+            }
+          ]
+        },
+        {
+          "type": "spacer"
+        },
+        {
+          "type": "text",
+          "text": "Anything Widget • widget.json",
+          "size": 10,
+          "color": "#9A9AA5",
+          "margin": {
+            "top": 6
+          }
+        }
+      ]
+    }
+  ]
+}

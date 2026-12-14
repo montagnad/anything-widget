@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Anything Widget</string>
+    <string name="widget_name">Anything Widget</string>
+    <string name="widget_description">Widget de tela inicial configurável por JSON e editável por agentes de IA.</string>
+</resources>
