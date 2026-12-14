@@ -129,7 +129,14 @@ pode ir em `local.properties` (`sdk.dir=...`) ou na variável `ANDROID_HOME`.
 ./gradlew installDebug
 # ou
 adb install -r app/build/outputs/apk/debug/app-debug.apk
+
+# APK release assinado (requer keystore.properties na raiz, não versionado;
+# sem ele o Gradle gera um app-release-unsigned.apk)
+./gradlew assembleRelease
 ```
+
+As releases oficiais (APK assinado + guia) ficam na aba
+[**Releases**](https://github.com/montagnad/anything-widget/releases).
 
 No Windows use `gradlew.bat`. O CI do GitHub Actions roda os testes e o
 `assembleDebug` a cada push/PR e publica o APK como artifact.
